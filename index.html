@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>송파구 데이터 뷰어</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@9/ol.css" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- 좌측 컨트롤 패널 -->
+    <div id="control-panel">
+      <div class="panel-header">
+        <h1>송파구 데이터 뷰어</h1>
+        <p class="subtitle">법정동 27 · 집계구 1278 · 필지 31,153</p>
+      </div>
+      <div class="layer-section">
+        <label class="layer-item">
+          <input type="checkbox" id="chk-admin" checked />
+          <span>법정동 경계</span>
+        </label>
+        <label class="layer-item sub">
+          <input type="checkbox" id="chk-label" checked />
+          <span>이름 라벨</span>
+        </label>
+        <label class="layer-item">
+          <input type="checkbox" id="chk-jipgye" />
+          <span>집계구 통계</span>
+        </label>
+        <label class="layer-item">
+          <input type="checkbox" id="chk-parcel" checked />
+          <span>필지 <span class="file-size">14 MB</span></span>
+        </label>
+        <div class="parcel-controls" id="parcel-controls">
+          <select id="parcel-mode">
+            <option value="usage">건축물 주용도</option>
+            <option value="zoning">용도지역</option>
+            <option value="jmok">지목</option>
+          </select>
+          <div class="opacity-row">
+            <span>투명도</span>
+            <input type="range" id="opacity-slider" min="0" max="100" value="80" />
+            <span id="opacity-label">80%</span>
+          </div>
+          <!-- 범례 -->
+          <div id="legend" class="legend"></div>
+          <!-- 필지 통계 요약 -->
+          <div class="parcel-summary">
+            <span>필지 31,153 · 건물 매칭 <span id="matched-count">20,664</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 지도 -->
+    <div id="map"></div>
+
+    <!-- 팝업 오버레이 -->
+    <div id="popup" class="popup hidden">
+      <div class="popup-content" id="popup-content"></div>
+    </div>
+
+    <!-- 우측 통계 패널 -->
+    <div id="stats-panel">
+      <div class="panel-header">
+        <span>📊 송파구 통계</span>
+        <button id="close-stats">✕</button>
+      </div>
+      <div class="tab-bar">
+        <button class="tab active" data-tab="usage">건축물 주용도</button>
+        <button class="tab" data-tab="zoning">용도지역</button>
+        <button class="tab" data-tab="jmok">지목</button>
+        <button class="tab" data-tab="jipgye">집계구 통계</button>
+      </div>
+      <div class="tab-subtitle">건축물대장 국토부 · 연면적 가중</div>
+      <div id="donut-container">
+        <canvas id="donut-chart" width="180" height="180"></canvas>
+      </div>
+      <div class="summary-row">
+        <div><strong id="total-parcels">31,153</strong><br/><span>필지</span></div>
+        <div><strong id="total-area">40,524,101</strong><br/><span>m² 연면적</span></div>
+      </div>
+      <div class="stats-table-wrapper">
+        <table id="stats-table">
+          <thead>
+            <tr>
+              <th>분류</th>
+              <th>필지</th>
+              <th>연면적</th>
+              <th>비율</th>
+            </tr>
+          </thead>
+          <tbody id="stats-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

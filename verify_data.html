@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>데이터 검증</title>
+</head>
+<body>
+    <h1>송파구 필지 데이터 검증</h1>
+    <div id="result"></div>
+
+    <script>
+    async function verifyData() {
+        try {
+            const response = await fetch('/data/parcels.geojson');
+            const data = await response.json();
+
+            const feat = data.features[0];
+            const coords = feat.geometry.coordinates[0];
+
+            const result = `
+=== parcels.geojson 검증 ===
+총 feature 수: ${data.features.length} (31153이어야 함)
+첫 번째 feature 꼭지점 수: ${coords.length} (5이면 bbox 오류!)
+첫 번째 feature PNU: ${feat.properties.pnu}
+첫 좌표: ${coords[0]} (lon: 127.0~127.2, lat: 37.4~37.6 범위여야 함)
+
+직사각형 여부 체크:
+`;
+
+            // 직사각형 여부 체크
+            const xs = [...new Set(coords.map(c => Math.round(c[0]*10000)/10000))];
+            const ys = [...new Set(coords.map(c => Math.round(c[1]*10000)/10000))];
+            const isRect = xs.length <= 2 && ys.length <= 2;
+
+            const finalResult = result + `
+고유 X 좌표 수: ${xs.length}
+고유 Y 좌표 수: ${ys.length}
+직사각형 여부: ${isRect} (false여야 정상!)
+
+${data.features.length === 5000 && !isRect ? '✅ 데이터 정상!' : '❌ 데이터 문제 있음'}
+`;
+
+            document.getElementById('result').innerHTML = '<pre>' + finalResult + '</pre>';
+            console.log(finalResult);
+
+        } catch (error) {
+            const errorMsg = '❌ 데이터 로드 실패: ' + error.message;
+            document.getElementById('result').innerHTML = errorMsg;
+            console.error(errorMsg);
+        }
+    }
+
+    verifyData();
+    </script>
+</body>
+</html>

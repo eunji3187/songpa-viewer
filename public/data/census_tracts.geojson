@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [127.08, 37.50],
+          [127.10, 37.50],
+          [127.10, 37.52],
+          [127.08, 37.52],
+          [127.08, 37.50]
+        ]]
+      },
+      "properties": {
+        "tot_cd": "1171051001",
+        "adm_cd": "11710",
+        "emd_nm": "잠실동",
+        "pop_total": 2850,
+        "pop_male": 1420,
+        "pop_female": 1430,
+        "household": 1180,
+        "housing": 1200,
+        "pop_density": 12500
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [127.10, 37.50],
+          [127.12, 37.50],
+          [127.12, 37.52],
+          [127.10, 37.52],
+          [127.10, 37.50]
+        ]]
+      },
+      "properties": {
+        "tot_cd": "1171051002",
+        "adm_cd": "11710",
+        "emd_nm": "잠실동",
+        "pop_total": 3200,
+        "pop_male": 1580,
+        "pop_female": 1620,
+        "household": 1350,
+        "housing": 1380,
+        "pop_density": 14000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [127.08, 37.47],
+          [127.10, 37.47],
+          [127.10, 37.49],
+          [127.08, 37.49],
+          [127.08, 37.47]
+        ]]
+      },
+      "properties": {
+        "tot_cd": "1171052001",
+        "adm_cd": "11710",
+        "emd_nm": "신천동",
+        "pop_total": 2680,
+        "pop_male": 1320,
+        "pop_female": 1360,
+        "household": 1120,
+        "housing": 1150,
+        "pop_density": 11800
+      }
+    }
+  ]
+}

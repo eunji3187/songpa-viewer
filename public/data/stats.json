@@ -1,0 +1,265 @@
+{
+  "건축물주용도": [
+    {
+      "name": "공동주택",
+      "count": 18688,
+      "area": 24302784,
+      "percent": 60.0,
+      "color": "#FF8C00"
+    },
+    {
+      "name": "단독주택",
+      "count": 434,
+      "area": 1300734,
+      "percent": 1.7,
+      "color": "#DC143C"
+    },
+    {
+      "name": "제1종근린생활시설",
+      "count": 2487,
+      "area": 2126855,
+      "percent": 5.2,
+      "color": "#00CED1"
+    },
+    {
+      "name": "제2종근린생활시설",
+      "count": 2487,
+      "area": 2126855,
+      "percent": 5.2,
+      "color": "#87CEEB"
+    },
+    {
+      "name": "업무시설",
+      "count": 6398,
+      "area": 1890643,
+      "percent": 4.9,
+      "color": "#4169E1"
+    },
+    {
+      "name": "판매시설",
+      "count": 181,
+      "area": 714562,
+      "percent": 1.8,
+      "color": "#FF69B4"
+    },
+    {
+      "name": "교육연구시설",
+      "count": 1927,
+      "area": 1679560,
+      "percent": 3.9,
+      "color": "#9370DB"
+    },
+    {
+      "name": "의료시설",
+      "count": 41,
+      "area": 714562,
+      "percent": 1.8,
+      "color": "#FF6347"
+    },
+    {
+      "name": "노인복지시설",
+      "count": 1,
+      "area": 287340,
+      "percent": 0.7,
+      "color": "#FFD700"
+    },
+    {
+      "name": "숙박시설",
+      "count": 10,
+      "area": 265136,
+      "percent": 0.5,
+      "color": "#8B4513"
+    },
+    {
+      "name": "종교시설",
+      "count": 85,
+      "area": 264136,
+      "percent": 0.7,
+      "color": "#9932CC"
+    },
+    {
+      "name": "운동시설",
+      "count": 92,
+      "area": 172389,
+      "percent": 0.4,
+      "color": "#32CD32"
+    },
+    {
+      "name": "문화및집회시설",
+      "count": 121,
+      "area": 129434,
+      "percent": 0.3,
+      "color": "#B8860B"
+    },
+    {
+      "name": "자동차관련시설",
+      "count": 3,
+      "area": 27134,
+      "percent": 0.1,
+      "color": "#708090"
+    },
+    {
+      "name": "미등록",
+      "count": 10489,
+      "area": 0,
+      "percent": 34.2,
+      "color": "#D3D3D3"
+    }
+  ],
+  "용도지역": [
+    {
+      "name": "제2종일반주거지역",
+      "count": 11234,
+      "area": 8920000,
+      "percent": 36.1,
+      "color": "#FF9090"
+    },
+    {
+      "name": "제3종일반주거지역",
+      "count": 7821,
+      "area": 6340000,
+      "percent": 25.1,
+      "color": "#FF7070"
+    },
+    {
+      "name": "일반상업지역",
+      "count": 2143,
+      "area": 4120000,
+      "percent": 6.9,
+      "color": "#FF4444"
+    },
+    {
+      "name": "근린상업지역",
+      "count": 1560,
+      "area": 980000,
+      "percent": 5.0,
+      "color": "#FF8888"
+    },
+    {
+      "name": "자연녹지지역",
+      "count": 980,
+      "area": 3200000,
+      "percent": 3.1,
+      "color": "#32CD32"
+    },
+    {
+      "name": "제1종일반주거지역",
+      "count": 3210,
+      "area": 2890000,
+      "percent": 10.3,
+      "color": "#FFB0B0"
+    },
+    {
+      "name": "일반공업지역",
+      "count": 612,
+      "area": 2100000,
+      "percent": 2.0,
+      "color": "#999999"
+    },
+    {
+      "name": "준주거지역",
+      "count": 480,
+      "area": 1600000,
+      "percent": 1.5,
+      "color": "#FF5050"
+    },
+    {
+      "name": "제1종전용주거지역",
+      "count": 320,
+      "area": 890000,
+      "percent": 1.0,
+      "color": "#FFF0F0"
+    },
+    {
+      "name": "미지정",
+      "count": 2793,
+      "area": 484000,
+      "percent": 9.0,
+      "color": "#DDDDDD"
+    }
+  ],
+  "지목": [
+    {
+      "name": "대",
+      "count": 24892,
+      "area": 18200000,
+      "percent": 79.9,
+      "color": "#FF8C00"
+    },
+    {
+      "name": "도로",
+      "count": 3210,
+      "area": 1850000,
+      "percent": 10.3,
+      "color": "#808080"
+    },
+    {
+      "name": "공원",
+      "count": 612,
+      "area": 2100000,
+      "percent": 2.0,
+      "color": "#32CD32"
+    },
+    {
+      "name": "하천",
+      "count": 480,
+      "area": 1600000,
+      "percent": 1.5,
+      "color": "#87CEEB"
+    },
+    {
+      "name": "잡종지",
+      "count": 320,
+      "area": 890000,
+      "percent": 1.0,
+      "color": "#C0C0C0"
+    },
+    {
+      "name": "전",
+      "count": 280,
+      "area": 750000,
+      "percent": 0.9,
+      "color": "#90EE90"
+    },
+    {
+      "name": "답",
+      "count": 240,
+      "area": 620000,
+      "percent": 0.8,
+      "color": "#4169E1"
+    },
+    {
+      "name": "임야",
+      "count": 180,
+      "area": 1200000,
+      "percent": 0.6,
+      "color": "#228B22"
+    },
+    {
+      "name": "학교용지",
+      "count": 120,
+      "area": 980000,
+      "percent": 0.4,
+      "color": "#9370DB"
+    },
+    {
+      "name": "창고용지",
+      "count": 80,
+      "area": 450000,
+      "percent": 0.3,
+      "color": "#556B2F"
+    },
+    {
+      "name": "기타",
+      "count": 739,
+      "area": 884101,
+      "percent": 2.3,
+      "color": "#AAAAAA"
+    }
+  ],
+  "summary": {
+    "total_parcels": 31153,
+    "matched_parcels": 20664,
+    "total_area": 40524101
+  }
+}
