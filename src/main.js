@@ -156,12 +156,12 @@ async function loadAllData() {
     showLoading();
 
     const [parcelsGeoJSON, buildingsJSON, adminGeoJSON, landUseJSON, censusGeoJSON, statsJSON] = await Promise.all([
-      fetch('/data/parcels.geojson').then(r => r.json()),
-      fetch('/data/buildings.json').then(r => r.json()),
-      fetch('/data/admin_boundary.geojson').then(r => r.json()),
-      fetch('/data/land_use.json').then(r => r.json()),
-      fetch('/data/census_tracts.geojson').then(r => r.json()),
-      fetch('/data/stats.json').then(r => r.json()),
+      fetch('./data/parcels.geojson').then(r => r.json()),
+      fetch('./data/buildings.json').then(r => r.json()),
+      fetch('./data/admin_boundary.geojson').then(r => r.json()),
+      fetch('./data/land_use.json').then(r => r.json()),
+      fetch('./data/census_tracts.geojson').then(r => r.json()),
+      fetch('./data/stats.json').then(r => r.json()),
     ]);
 
     buildingsData = buildingsJSON;
