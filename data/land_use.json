@@ -1,0 +1,42 @@
+{
+  "songpa_1": {
+    "zoning_code": "UQA022",
+    "zoning_name": "제2종일반주거지역",
+    "jmok_code": "08",
+    "jmok_name": "대",
+    "land_area": 260.5,
+    "land_price": 3850000
+  },
+  "songpa_2": {
+    "zoning_code": "UQA033",
+    "zoning_name": "제3종일반주거지역",
+    "jmok_code": "08",
+    "jmok_name": "대",
+    "land_area": 180.2,
+    "land_price": 4200000
+  },
+  "songpa_3": {
+    "zoning_code": "UCA100",
+    "zoning_name": "일반상업지역",
+    "jmok_code": "08",
+    "jmok_name": "대",
+    "land_area": 450.8,
+    "land_price": 8500000
+  },
+  "songpa_4": {
+    "zoning_code": "UQA011",
+    "zoning_name": "제1종일반주거지역",
+    "jmok_code": "08",
+    "jmok_name": "대",
+    "land_area": 320.1,
+    "land_price": 3200000
+  },
+  "songpa_5": {
+    "zoning_code": "UIA100",
+    "zoning_name": "일반공업지역",
+    "jmok_code": "15",
+    "jmok_name": "도로",
+    "land_area": 1200.0,
+    "land_price": 2100000
+  }
+}

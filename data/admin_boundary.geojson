@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [127.05, 37.50],
+          [127.15, 37.50],
+          [127.15, 37.53],
+          [127.05, 37.53],
+          [127.05, 37.50]
+        ]]
+      },
+      "properties": {
+        "emd_cd": "11710101",
+        "emd_nm": "잠실동",
+        "adm_se": "법정동"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [127.08, 37.47],
+          [127.18, 37.47],
+          [127.18, 37.50],
+          [127.08, 37.50],
+          [127.08, 37.47]
+        ]]
+      },
+      "properties": {
+        "emd_cd": "11710102",
+        "emd_nm": "신천동",
+        "adm_se": "법정동"
+      }
+    }
+  ]
+}
